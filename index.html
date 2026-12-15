@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sagar Senchuri, a Computer Engineering student and aspiring software developer.">
+  <title>Sagar Senchuri | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Sagar Senchuri home"><span>SS</span><b>Sagar Senchuri</b></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> COMPUTER ENGINEERING STUDENT</div>
+        <h1>Hi, I'm <span>Sagar</span>.<br> I build things<br class="desktop-break"> for the web.</h1>
+        <p class="hero-text">A curious Computer Engineering student learning to turn ideas into useful software — one project at a time.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta"><span>📍 Pokhara, Nepal</span><span>🎓 Ambika Secondary School</span></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative code illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><i></i><i></i><i></i><span>sagar.py</span></div>
+          <pre><code><em>class</em> Developer:
+  name = <strong>"Sagar"</strong>
+  focus = [
+    <b>"Python"</b>,
+    <b>"JavaScript"</b>,
+    <b>"Web Development"</b>
+  ]
+
+  <em>def</em> <strong>keep_building</strong>(self):
+    <em>return</em> <u>"Always learning."</u></code></pre>
+        </div>
+        <div class="float-tag tag-one">{" "} &lt;/&gt; Web</div>
+        <div class="float-tag tag-two">Python · SQL</div>
+      </div>
+    </section>
+
+    <section class="quick-strip">
+      <div class="container strip-inner"><span>LEARNING BY BUILDING</span><b>Python</b><b>Java</b><b>JavaScript</b><b>SQLite</b><b>Flask</b></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-label">01 / ABOUT ME</div>
+      <div class="about-grid">
+        <div><h2>Curiosity first.<br><span>Progress always.</span></h2></div>
+        <div class="about-copy">
+          <p>I'm <strong>Sagar Senchuri</strong>, currently pursuing the Grade 9–12 Computer Engineering course at <strong>Ambika Secondary School</strong>.</p>
+          <p>I enjoy programming, solving problems, and creating practical projects. My learning journey has included Python, databases, Java, and frontend web development. I'm especially interested in backend development and building helpful applications.</p>
+          <p class="muted">I believe the best way to learn technology is to understand the fundamentals, practice consistently, and build real projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-label">02 / WHAT I'M LEARNING</div>
+        <div class="section-heading"><h2>My toolkit<span>.</span></h2><p>Technologies I have explored through classes, practice, and personal projects.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon purple">Py</div><h3>Python</h3><p>Programming fundamentals, functions, OOP, and application logic.</p><span class="skill-type">PROGRAMMING</span></article>
+          <article class="skill-card"><div class="skill-icon yellow">SQL</div><h3>SQLite & MySQL</h3><p>Creating tables, inserting records, querying data, and connecting databases.</p><span class="skill-type">DATABASES</span></article>
+          <article class="skill-card"><div class="skill-icon blue">JS</div><h3>JavaScript</h3><p>Learning the language, DOM interactions, and asynchronous web concepts.</p><span class="skill-type">WEB DEVELOPMENT</span></article>
+          <article class="skill-card"><div class="skill-icon orange">J</div><h3>Java</h3><p>Object-oriented programming and strengthening problem-solving skills.</p><span class="skill-type">PROGRAMMING</span></article>
+          <article class="skill-card"><div class="skill-icon pink">UI</div><h3>HTML & CSS</h3><p>Building page structure, responsive layouts, and clean interfaces.</p><span class="skill-type">FRONTEND</span></article>
+          <article class="skill-card"><div class="skill-icon green">AI</div><h3>AI & APIs</h3><p>Exploring Gemini API, function calling, and simple AI assistant workflows.</p><span class="skill-type">EXPLORING</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-label">03 / SELECTED WORK</div>
+      <div class="section-heading"><h2>Projects & practice<span>.</span></h2><p>A selection of projects and learning experiments from my development journey.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured">
+          <div class="project-visual visual-lilac"><div class="mini-window"><div class="mini-dots">● ● ●</div><div class="task-row"><i></i> Plan study session</div><div class="task-row"><i></i> Review Java basics</div><div class="task-row"><i></i> Practice Python</div><div class="mini-bar"></div></div><span class="visual-caption">01 — PRODUCTIVITY</span></div>
+          <div class="project-info"><div class="project-topline"><span>PYTHON · SQLITE</span><span>01</span></div><h3>Task Manager</h3><p>A command-line task management project that stores tasks in an SQLite database and retrieves them when needed.</p><div class="chips"><span>Python</span><span>SQLite</span><span>CRUD</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-blue"><div class="database-graphic"><div class="db-cylinder">DATABASE</div><div class="db-arrow">↕</div><div class="db-screen">CONTACTS<br><small>Name · Number · Email</small></div></div><span class="visual-caption">02 — DATABASE APP</span></div>
+          <div class="project-info"><div class="project-topline"><span>PYTHON · DATABASE</span><span>02</span></div><h3>Contact Book</h3><p>A practice application for organizing contact information and learning how programs work with stored records.</p><div class="chips"><span>Python</span><span>SQLite</span></div></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-peach"><div class="ai-graphic"><div class="ai-orb">✳</div><div class="ai-chat">How can I help you study?<span>Build a focused study plan…</span></div></div><span class="visual-caption">03 — AI EXPERIMENT</span></div>
+          <div class="project-info"><div class="project-topline"><span>PYTHON · GEMINI API</span><span>03</span></div><h3>AI Study Assistant</h3><p>An ongoing learning project exploring AI responses, function calling, and study-related helper tools.</p><div class="chips"><span>Python</span><span>Gemini API</span><span>Function calling</span></div></div>
+        </article>
+      </div>
+      <p class="project-note">These are learning projects and prototypes. Project descriptions can be updated as features are completed.</p>
+    </section>
+
+    <section class="quote-section">
+      <div class="container quote-inner"><span class="quote-mark">“</span><blockquote>Don't just learn how technology works.<br><em>Build something with it.</em></blockquote><p>MY APPROACH TO LEARNING</p></div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-label">04 / CONTACT</div>
+      <div class="contact-box"><div><h2>Have an idea?<br><span>Let's connect.</span></h2><p>I'm open to learning opportunities, project discussions, and connecting with fellow tech learners.</p></div><div class="contact-details"><span class="contact-label">EMAIL ME</span><a href="mailto:msmartechcompany@gmail.com">msmartechcompany@gmail.com ↗</a><span class="contact-location">Pokhara, Nepal</span></div></div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span>SS</span><b>Sagar Senchuri</b></a><p>Designed & built with curiosity. © <span id="year"></span> Sagar Senchuri</p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
